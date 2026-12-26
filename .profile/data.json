@@ -1,13 +1,13 @@
 {
- "key": "26b01da7",
+ "key": "a95c76cf",
  "stars": 2,
- "contributions": 230,
+ "contributions": 231,
  "repos": 19,
  "followers": 11,
  "languages": [
   [
    "C",
-   166256
+   174611
   ],
   [
    "HTML",
@@ -23,15 +23,15 @@
   ],
   [
    "Assembly",
-   3363
+   8908
   ],
   [
    "C++",
    2868
   ],
   [
-   "JavaScript",
-   982
+   "Linker Script",
+   1456
   ]
  ],
  "days": [
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 26,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 7
  },
  "pins": [],
